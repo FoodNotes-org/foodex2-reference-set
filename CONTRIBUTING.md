@@ -37,7 +37,7 @@ More foods from the **same edition** of a source go in the same file. A **new ed
 
 ## Propose a code
 
-1. Set `proposed_code`, checked against the current MTX release (see README; today `17.1`). If you agree with the published code, leave `proposed_code` empty and review that code instead.
+1. Set `proposed_code`, checked against the current MTX release (see README; today `17.1`), for food consumption data: a base term reportable in the exposure hierarchy. If you agree with the published code, leave `proposed_code` empty and review that code instead.
 2. Set `mtx_release` to that release.
 3. Set `coded_by` to your name or organization.
 4. Set `status` to `draft`.
