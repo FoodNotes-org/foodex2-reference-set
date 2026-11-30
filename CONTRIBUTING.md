@@ -47,6 +47,26 @@ To disagree with a published code, leave `published_code` as it is, put your
 code in `proposed_code`, set `status` to `draft`, and explain why in `notes`.
 
 
+## Which descriptors to code
+
+1. **Code what the description names**, in its words or by the meaning of a
+   dish or product name: "whole" goat milk, apples "with skin", tuna "wild
+   caught", vegetable "tempura" (battered, deep fried). The source named it
+   for a reason; do not weigh whether it matters.
+2. **Unless the code already says it**: the base term carries it in the
+   catalogue (implicit facets), its name or scope note says it, or another
+   descriptor in the code does. No "Green" beside the source "Pepper, green";
+   no "Raw, no heat treatment" on a raw primary commodity.
+3. **Code a word only with a descriptor that says what the word says.** "Raw"
+   pork is not "Raw but intended to be eaten cooked"; "raw" bulgur is uncooked,
+   not unheated. When no descriptor fits, put the word in `free_text`.
+4. **A descriptor the description does not name** may be added when it holds
+   for this food, but not when it holds for every food the base term covers:
+   raw pork is always eaten cooked.
+5. **Intended use** (facet F24) only when it tells foods apart: cooking
+   gooseberries, not raw pork. Ready-to-eat goes in Qualitative-info (F10).
+
+
 ## Review a code
 
 1. Check the row's code against the catalogue and EFSA's guidance: `proposed_code` when it is filled, otherwise `published_code`. You cannot review a code you wrote yourself.
