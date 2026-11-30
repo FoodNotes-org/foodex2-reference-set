@@ -51,8 +51,11 @@ code in `proposed_code`, set `status` to `draft`, and explain why in `notes`.
 
 1. **Code what the description names**, in its words or by the meaning of a
    dish or product name: "whole" goat milk, apples "with skin", tuna "wild
-   caught", vegetable "tempura" (battered, deep fried). The source named it
-   for a reason; do not weigh whether it matters.
+   caught", vegetable "tempura" (battered, deep fried), sherbet sweets (sugar,
+   acid). The source named it for a reason; do not weigh whether it matters.
+   A brand name means what the product's label says: code its main
+   ingredients and fortification from the label, and cite the label in
+   `notes`.
 2. **Unless the code already says it**: the base term carries it in the
    catalogue (implicit facets), its name or scope note says it, or another
    descriptor in the code does. No "Green" beside the source "Pepper, green";
