@@ -3,25 +3,25 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2323,Aardappelpuree instant- bereid m water,A0C6J#F04.A011E$F04.A03DL,A0C6J#F04.A03DL,,NL,nl,17.1,Jorn Mineur,draft,,The base term implies the dried potato; bereid m water names the water.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3199,Ansjovis rauw,A02DD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5493,Asperge groene gekookt,A00RT#F28.A07GL,A00RT#F10.A0F2Q$F28.A07GL,,NL,nl,17.1,Jorn Mineur,draft,,"Groene (green) is recorded as Green, to distinguish from white asparagus, which is commonly eaten in the Netherlands."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",689,Avocado,A01LB,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",689,Avocado,A01LB,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2615,Azijn,A044L#F26.A07XD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",531,Bakmix voor poffertjes,A0CSN#F10.A07XK,,,NL,nl,17.1,,,,"Under review: the name does not say White/refined, and poffertjes mix often contains buckwheat flour."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",665,Banaan bak- rijp rauw,A01LE,A01LE#F10.A07XL,,NL,nl,17.1,Jorn Mineur,draft,,Rijp (ripe) is recorded as Ripe / mature.
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1220,Basilicum gedroogd,A016Y,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1220,Basilicum gedroogd,A016Y,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",164,Bessen kruis-,A0CFN,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",3268,Bier bok-,A03MD,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",829,Bieslook vers,A00XD,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",3268,Bier bok-,A03MD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",829,Bieslook vers,A00XD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",943,Bitterbal bereid in oven,A040C#F04.A01QV$F04.A0F1N$F26.A07XE$F28.A07GX$F28.A07HK,,,NL,nl,17.1,,,,"Under review: whether bereid in oven is Baking or Roasting. Beef and white sauce are the ragout, which defines a bitterbal."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",961,Bonen snij- gekookt,A00PD#F28.A07GL,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",62,Bonen tuin- rauw,A012A,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1530,Boterproduct halfvolle,A039C#F10.A077B,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",430,Cacaopoeder,A03HG,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",961,Bonen snij- gekookt,A00PD#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",62,Bonen tuin- rauw,A012A,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1530,Boterproduct halfvolle,A039C#F10.A077B,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",430,Cacaopoeder,A03HG,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2535,Cacaopoeder gezoet Nesquik,A03HH#F09.A0EXD$F09.A0EXE$F09.A0EXG$F09.A0EXM$F09.A0EXN$F09.A0EXY$F10.A077J,A03HH#F09.A0EXM$F09.A0EXN$F10.A077J,brand=Nesquik,NL,nl,17.1,Jorn Mineur,draft,,"The fortification agents RIVM lists differ from the current Nesquik Original label (sugar, skimmed cocoa powder, soya lecithin, salt, vitamins C and D, natural flavour, cinnamon): https://www.nesquik.nl/product/nesquik-original. The code follows the label: vitamins C and D are the fortification agents. With added sugar records gezoet."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1937,Chips tortilla naturel,A00FD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",5147,Chocolade extra puur,A034G,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",5147,Chocolade extra puur,A034G,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",432,Chocolade puur,A034J,A034G,,NL,nl,17.1,Jorn Mineur,draft,,"Puur / dark chocolate is Bitter chocolate, not Milk chocolate."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2375,Chocolade puur m hazelnoten,A034Q#F04.A014L$F04.A034J,A034Q#F04.A014L$F04.A034G,,NL,nl,17.1,Jorn Mineur,draft,,"Puur (dark) chocolate is Bitter chocolate, not Milk chocolate."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",922,Courgette rauw,A00JR,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",922,Courgette rauw,A00JR,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5518,Couscous volkoren rauw,A008C#F28.A07HS,A008C#F10.A06HR,,NL,nl,17.1,Jorn Mineur,draft,,"The name says volkoren (wholemeal), recorded as Integral /not refined. Raw, no heat treatment is left out: couscous is steamed in production, so rauw here means uncooked."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5095,Cracker mini- naturel,A005Y,A005Y#F10.A16YC,,NL,nl,17.1,Jorn Mineur,draft,,Mini is recorded as Small.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",751,Drop Engelse,A035J,,,NL,nl,17.1,,confirmed,Jorn Mineur,
@@ -33,10 +33,10 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2363,Gehakt cordon bleu rauw,A03VV#F04.A003X$F04.A007A$F04.A01RG$F04.A023K$F04.A02VA$F04.A03DL$F26.A07XE$F28.A07HK$F28.A07HS,,,NL,nl,17.1,,,,Under review: the base term for a breaded minced-meat patty filled with ham and cheese. Recipe ingredients such as flour and water are dropped.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1576,Gehakt lams- gebakken,A01RK#F28.A07GR$F28.A07KY,,,NL,nl,17.1,,,,"Under review: Lamb fresh meat with Mincing (RIVM) or Sheep, minced meat with lamb as source; and whether gebakken is Frying or Pan frying."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",441,Gistextract Marmite,A043P#F09.A0EXP$F09.A0EXQ$F09.A0EXX$F09.A0EXY,A043P#F09.A0EXP$F09.A0EXQ$F09.A0EXV$F09.A0EXX$F09.A0EXY,brand=Marmite,NL,nl,17.1,Jorn Mineur,draft,,"The current label lists thiamin, riboflavin, niacin, vitamin B12 and folic acid: https://www.marmite.co.uk/nutrition-information.html. RIVM's code lacks niacin."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",5417,Gnocchi gekookt,A008D#F28.A07GL,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",5417,Gnocchi gekookt,A008D#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1007,Granaatappel,A01LH,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5544,Jackfruit in water blik,A01NN#F26.A07XE$F27.A01LR,A01NN#F06.A06YG$F27.A01LR,,NL,nl,17.1,Jorn Mineur,draft,,In water is the surrounding medium. Other is dropped: Jackfruits names the fruit exactly (EFSA 2020 maintenance report).
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",858,Juspoeder,A043T,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",858,Juspoeder,A043T,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1939,Kaas blauwschimmel Gorgonzola,A030H,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5234,Kaas Danish Blue,A030B#F26.A07XE,A030B#F26.A07XE$F27.A02LV,,NL,nl,17.1,Jorn Mineur,draft,,Danish Blue is made from cow milk; the base term implies only Milk. Other stays: the catalogue has no term for Danish Blue.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",882,Kaas Kernhemmer 60+,A02SV,,,NL,nl,17.1,,,,"Under review: which cheese group Kernhem belongs to, and whether 60+ is a fat claim."
@@ -45,7 +45,7 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3001,Kalkoenfilet (vleeswaar),A023T,A023T#F20.A07QM,,NL,nl,17.1,Jorn Mineur,draft,,"A filet is a boneless cut, recorded as W/o bone."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",167,Kersen zure,A01GH,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1215,Ketjap zoet,A044R,A044R#F10.A0CQM,,NL,nl,17.1,Jorn Mineur,draft,,Zoet (sweet) is recorded as Sweet / mild.
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",231,Kiemen tarwe-,A004Q,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",231,Kiemen tarwe-,A004Q,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2654,Kipfilet (vleeswaar),A023X#F27.A01SP,A023X#F20.A07QM$F27.A01SP,,NL,nl,17.1,Jorn Mineur,draft,,"A filet is a boneless cut, recorded as W/o bone."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",677,Klaroen rauw,A00ML,A0DKF,,NL,nl,17.1,Jorn Mineur,draft,,In the Netherlands klaroen is Surinamese Amaranthus dubius (spleen amaranth). Amaranth leaves is the parent genus term; Spleen amaranth leaves is the species.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1802,Knackebrod Sandwich Wasa,A005Y#F26.A07XE,A03YZ#F26.A07XD,brand=Wasa,NL,nl,17.1,Jorn Mineur,draft,,The name is a crispbread sandwich with filling. Sandwich and sandwich-like dishes with Unspecified records that; there are several Wasa sandwich flavours and the NEVO name does not say which.
@@ -53,17 +53,17 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1477,Koekje suikervrij,A009X#F10.A077K,A009V#F10.A077L$F26.A07XD,,NL,nl,17.1,Jorn Mineur,draft,,"Biscuits, sweet, plain is too specific for a bare koekje. Suikervrij is Sugar free, closer to the name than Without added sugar. Unspecified marks that no biscuit subtype is given."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",836,Koekje zand-,A009X#F04.A003X$F04.A032K$F04.A039E$F04.A042R,,,NL,nl,17.1,,,,"Under review: Biscuits, sweet, plain (RIVM) or Butter biscuits. The recipe ingredients (flour, sugar, margarine, salt) are dropped."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5039,Koffie latte macchiato vers bereid,A03KH#F04.A02LY$F04.A03KC$F26.A07XE,,,NL,nl,17.1,,,,"Under review: Coffee drink, cappuccino with Other (RIVM) or Coffee with milk or cream."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",3359,Kokoswater naturel,A0F4S,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",29,Koolraap gekookt,A00RD#F28.A07GL,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",352,Kreeft gekookt,A02FP#F28.A07GL,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1445,Lamskarbonade rauw,A01RK,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",403,Likeur 15-25 vol% alc,A03NS#F26.A07XD,,alcohol=15-25 % vol,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",3359,Kokoswater naturel,A0F4S,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",29,Koolraap gekookt,A00RD#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",352,Kreeft gekookt,A02FP#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1445,Lamskarbonade rauw,A01RK,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",403,Likeur 15-25 vol% alc,A03NS#F26.A07XD,,alcohol=15-25 % vol,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2134,Limonade vruchten- Dubbelfrisss,A03EV,A03EA,brand=Dubbelfrisss,NL,nl,17.1,Jorn Mineur,draft,,"The Dubbelfrisss label lists fruit juice from concentrate, not fruit. Fruit soft drink, mixed fruit is scoped as a soft drink with minor amounts of mixed fruit; Soft drink, with fruit juice is the term for a soft drink made with juice."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1609,Makreel in olie blik,A0FBV#F06.A06XJ,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1609,Makreel in olie blik,A0FBV#F06.A06XJ,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5584,Meel rijst- volkoren,A003F#F10.A06HR,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2240,Melk geiten- volle,A02MB#F10.A077A,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",280,Melk koffie- volle,A02PF#F10.A077A,A02PF#F10.A077A$F24.A0F3C,,NL,nl,17.1,Jorn Mineur,draft,,"Koffiemelk is evaporated milk made for whitening coffee, recorded as Intended for use as hot drink creamer/whitener."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",294,Melk magere,A02MA,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",294,Melk magere,A02MA,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3341,Meloen cantaloupe,A00KF,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3206,Mihoen gekookt,A008F#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2676,Muesli krokante m chocolade,A00EL#F04.A00EL$F04.A034J,A00EL#F04.A0EQD$F28.A07GX,,NL,nl,17.1,Jorn Mineur,draft,,"A base term is not its own ingredient. The name says chocolate, not milk chocolate. Krokante (crunchy) muesli is baked."
@@ -71,10 +71,10 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1812,Nectarine,A01GN,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1901,Nier varkens- rauw,A01YM,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2886,Noten cashew- gezouten,A014H#F10.A0CJK,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",5112,Noten pistache ongezouten,A014Q#F10.A0CQE,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",5112,Noten pistache ongezouten,A014Q#F10.A0CQE,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",317,Olie zonnebloem-,A037D,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",2005,Ontbijtproduct Special K Original Kellogg's,A00EM#F09.A0EXD$F09.A0EXM$F09.A0EXP$F09.A0EXQ$F09.A0EXS$F09.A0EXV$F09.A0EXX$F09.A0EXY,,brand=Kellogg's Special K Original,NL,nl,17.1,,draft,,"The fortification agents match the current label: niacin, iron, riboflavin, thiamine, vitamin B6, folic acid, vitamin D and vitamin B12."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1892,Paksoi rauw,A00GJ,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",2005,Ontbijtproduct Special K Original Kellogg's,A00EM#F09.A0EXD$F09.A0EXM$F09.A0EXP$F09.A0EXQ$F09.A0EXS$F09.A0EXV$F09.A0EXX$F09.A0EXY,,brand=Kellogg's Special K Original,NL,nl,17.1,,confirmed,Jorn Mineur,"The fortification agents match the current label: niacin, iron, riboflavin, thiamine, vitamin B6, folic acid, vitamin D and vitamin B12."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1892,Paksoi rauw,A00GJ,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5084,Pap Nestle Pyjamapapje kant-en-klaar,A03RH#F04.A003Y$F04.A02MA$F09.A0EXA$F09.A0EXD$F09.A0EXE$F09.A0EXH$F09.A0EXK$F09.A0EXL$F09.A0EXM$F09.A0EXN$F09.A0EXP$F09.A0EXQ$F09.A0EXS$F09.A0EXV$F09.A0EXX$F09.A0EXY$F09.A0EXZ,A03RH#F04.A02MA$F04.A04KS$F09.A0EXA$F09.A0EXE$F09.A0EXK$F09.A0EXL$F09.A0EXM$F09.A0EXN$F09.A0EXP$F09.A0EXQ$F09.A0EXR$F09.A0EXS$F09.A0EXT$F09.A0EXV$F09.A0EXX$F09.A0EXY$F09.A0EXZ,brand=Nestlé PyjamaPapje,NL,nl,17.1,Jorn Mineur,draft,,"PyjamaPapje comes in five ready-to-drink flavours and the name does not say which: https://www.nestlebabyvoeding.nl/nestle-baby/nestle-pyjamapapje. The code has what all five labels share: skimmed milk, a cereal flour (wheat or rice), vitamins A, B1, B2, B3, B5, B6, B7, B9, B12, C, D, E and K, zinc and iodine. Iron and added calcium are not in every flavour."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",32,Paprika groene gekookt,A00JA#F28.A07GL,A00JA#F01.A05CP$F28.A07GL,,NL,nl,17.1,Jorn Mineur,draft,,"Groene (green) is recorded with the source Pepper, green (as plant), as for green sweet pepper raw."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",31,Paprika groene rauw,A00JA,A00JA#F01.A05CP,,NL,nl,17.1,Jorn Mineur,draft,,"Groene (green) is recorded with the source Pepper, green (as plant)."
@@ -83,14 +83,14 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3128,Pastinaak gekookt,A00QR#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",338,Pekelvlees,A0B9G,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",187,Peren gedroogd,A01MH,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",454,Piccalilly,A045Z,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",454,Piccalilly,A045Z,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",681,Poeng rauw,A00KL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1621,Poon bereid in magnetron z toev,A029R#F26.A07XE$F28.A0BA1,A02AG#F01.A08NH$F28.A07HB,,NL,nl,17.1,Jorn Mineur,draft,,Poon is gurnard: Miscellaneous demersal marine fishes with the source Gurnards is more precise than Marine fish with Other. Bereid in magnetron is Microwave-cooking.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",40,Rabarber rauw,A00SD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2682,Rijst meergranen- gekookt,A001G#F04.A001G$F04.A03DL$F28.A07GL,,,NL,nl,17.1,,,,"Under review: whether meergranenrijst is Rice grain, mixed or Mixture of grains. A base term is not its own ingredient, and boiling implies the water."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2276,Room kook- light,A02ML#F07.A071P,A02MM#F10.A0CRG$F24.A07VS,,NL,nl,17.1,Jorn Mineur,draft,,"Kookroom is cream made for heating, usually with a starch or stabiliser added, so the base is Cream with other ingredients. Cream, plain carries a legal class that excludes reduced-fat cream, and this cream is light. Light and Intended to be eaten cooked record what the name states. The 7.2 % fat is a measured value the name does not state."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1413,Runder doorregen lappen rauw,A01QX,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1400,Runderbiefstuk rauw,A01QX,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1413,Runder doorregen lappen rauw,A01QX,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1400,Runderbiefstuk rauw,A01QX,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1416,Rundertong rauw,A020S,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3229,Salade kip-sate- lunch/borrel,A042L#F04.A00GC$F04.A011F$F04.A015H$F04.A01SP$F04.A032J$F04.A036N$F04.A03DL$F04.A042P$F04.A043V$F04.A044L,A042L#F04.A015H$F04.A01SP$F04.A043V,,NL,nl,17.1,Jorn Mineur,draft,,"Chicken and satay (peanut) sauce define the salad; the catalogue has no satay sauce term. Cabbage, starch, sugar, oil, water, salt and vinegar are recipe ingredients and are dropped."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2507,Sap multivruchten-,A03AP#F04.A01EA$F04.A01KC$F04.A01LF$F04.A039M$F04.A039R$F04.A03AC$F04.A03AF$F04.A03AH$F04.A03AK$F04.A03AM,A03AP,,NL,nl,17.1,Jorn Mineur,draft,,The name names no fruits; RIVM's ten fruits and juices are one recipe.
@@ -105,13 +105,13 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2218,Sportdrank Extran Energy,A03GB#F09.A0EXN,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1147,Spruitjes diepvries gekookt,A00FV#F28.A07GL$F28.A07KQ,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",55,Spruitjes gekookt,A00FV#F28.A07GL,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",357,Stokvis geweekt,A02JR#F28.A07MS,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",357,Stokvis geweekt,A02JR#F28.A07MS,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3360,Stroop appel- peren,A033Z#F26.A07XE$F27.A01DJ$F27.A01DP,A033Z#F27.A01DJ$F27.A01DP,,NL,nl,17.1,Jorn Mineur,draft,,"Other is dropped: Apples and Pears name the source commodities exactly, so the facets fully specify the food. The 2020 maintenance report adds Other only when they cannot."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1652,Stroop maismout-,A034C,,,NL,nl,17.1,,,,Under review: Corn syrup (RIVM) or Malt extract from maize.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3252,Surimi,A02KE,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3239,Taai-taai,A00CS,,,NL,nl,17.1,,,,Under review: Lebkuchen (RIVM) or Gingerbread.
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",255,Taart slagroom-,A00AV#F04.A02ML,,,NL,nl,17.1,,draft,,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",694,Tamarinde,A019J,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",255,Taart slagroom-,A00AV#F04.A02ML,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",694,Tamarinde,A019J,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3007,Tarwebrood bruin koolhydraatverlaagd,A0BY0#F09.A0EXA$F26.A07XE,,,NL,nl,17.1,,,,Under review: the base term for a carbohydrate-reduced brown wheat bread.
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2795,Tarwebroodje wit hard,A004Y#F09.A0EXA,A004Y#F09.A0EXA$F10.A0CJP,,NL,nl,17.1,Jorn Mineur,draft,,"Hard (crusty) is recorded as Hard. Iodine stays: Dutch bread is usually made with iodised bakery salt, which is voluntary (Warenwetbesluit Toevoeging micro-voedingsstoffen aan levensmiddelen, art. 9a)."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2352,Tarwekrentenbrood wit m spijs,A004Y#F04.A004Y$F04.A035N$F09.A0EXA,,,NL,nl,17.1,,,,"Under review: the base term for currant bread with almond paste. A base term is not its own ingredient. Iodine stays: Dutch bread is usually made with iodised bakery salt, which is voluntary (Warenwetbesluit Toevoeging micro-voedingsstoffen aan levensmiddelen, art. 9a)."
@@ -120,11 +120,11 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",5141,Tzatziki,A0FDF#F04.A002R$F04.A00GZ$F04.A00JM$F04.A037D$F04.A042P$F04.A16GH,A0FDF,,NL,nl,17.1,Jorn Mineur,draft,,"Tzatziki names the food; yoghurt, cucumber and garlic are part of what it is. Maize starch, oil and salt are recipe ingredients."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2737,Ui sla- rauw,A00HH,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1158,Ui zilver- zoetzuur natriumarm glas,A00ZJ#F06.A06YF$F10.A0CQE$F27.A00HD,A00ZJ#F06.A06YF$F10.A0B8M$F27.A00HD,,NL,nl,17.1,Jorn Mineur,draft,,"Natriumarm is a low-sodium claim, recorded as Low sodium / reduced salt; Without added salt says something else."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1420,Varkenshamlappen rauw,A01RG,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1423,Varkenshamschijf rauw,A01RG,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1788,Varkensribkarbonade rauw,A01RG,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1790,Varkensschnitzel ongepaneerd rauw,A01RG,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",1430,Varkensschouderlappen rauw,A01RG,,,NL,nl,17.1,,draft,,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1420,Varkenshamlappen rauw,A01RG,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1423,Varkenshamschijf rauw,A01RG,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1788,Varkensribkarbonade rauw,A01RG,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1790,Varkensschnitzel ongepaneerd rauw,A01RG,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",1430,Varkensschouderlappen rauw,A01RG,,,NL,nl,17.1,,confirmed,Jorn Mineur,"Raw but intended to be eaten cooked is coded only when it tells the food apart from a kind eaten raw, as for cooking gooseberries; raw meat cuts are cooked anyway, so it adds nothing. The cut is not Other: the catalogue describes cuts with part-nature descriptors, and the only child of Pig fresh meat is minced meat, a processed form."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",415,Vermouth zoete,A03NH,A03NH#F10.A0CQM,,NL,nl,17.1,Jorn Mineur,draft,,"Zoete (sweet) is recorded as Sweet / mild, as for ketjap zoet."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",749,Vlaaivulling blik,A01QP#F04.A002R$F04.A01DJ$F04.A01EA$F04.A01EE$F04.A01FN$F04.A01FP$F04.A01GK$F04.A032J$F04.A03DL,A01QP#F28.A0BYP,,NL,nl,17.1,Jorn Mineur,draft,,"The name names no fruits; RIVM's fruits, starch, sugar and water are one recipe. Blik (tinned) is recorded as Canning / jarring."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",213,Vlokken haver-,A00DJ,,,NL,nl,17.1,,,,"Under review: Rolled oats, instant (RIVM) or Oat rolled grains."
@@ -132,10 +132,10 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",600,Water >100 mg calcium p liter,A03DL,,,NL,nl,17.1,,,,"Under review: Tap water (RIVM), Drinking water or a mineral water for water with more than 100 mg calcium per litre."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",421,Whisky,A03PF,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",568,Worst bloed-,A025S,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",5339,Yoghurt geiten- volle,A02NN#F10.A077A,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",5339,Yoghurt geiten- volle,A02NN#F10.A077A,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",3282,Yoghurt halfvolle lactosevrij,A02NG#F10.A077G$F10.A0CQD,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1898,Zeewier agar agar gedroogd,A00ZQ#F26.A07XE$F27.A00VE,A047Y#F26.A07XE$F27.A00VE$F28.A07KG,,NL,nl,17.1,Jorn Mineur,draft,,"Agar agar is a gelling agent extracted from red algae, not a dried vegetable, so the base is Gelling agent. Gelling agent is a derivative, so the red algae it is extracted from is a source commodity, not an ingredient. Other is added: agar has no term, and Gelling agent from red algae also covers carrageenan, so the facets cannot fully specify the food (EFSA 2020 maintenance report). Drying is stated and not implied by the base, so it is coded."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1623,Zeewolf bereid in magnetron z toev,A029Z#F28.A0BA1,A029Z#F28.A07HB,,NL,nl,17.1,Jorn Mineur,draft,,"Bereid in magnetron is Microwave-cooking, narrower than Cooking and similar thermal preparation processes."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",590,Zemelen tarwe-,A004P,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2370,Zoutje luchtig maisbasis,A00FE,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",450,Zuurtjes,A034X,,,NL,nl,17.1,,draft,,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",450,Zuurtjes,A034X,,,NL,nl,17.1,,confirmed,Jorn Mineur,
