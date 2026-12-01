@@ -68,6 +68,12 @@ code in `proposed_code`, set `status` to `draft`, and explain why in `notes`.
    raw pork is always eaten cooked.
 5. **Intended use** (facet F24) only when it tells foods apart: cooking
    gooseberries, not raw pork. Ready-to-eat goes in Qualitative-info (F10).
+6. **A cooking medium** is not coded itself, but what it adds to the food is,
+   when the description names it. Unsalted or salted cooking water gives
+   "Without added salt" or "With added salt" (F10). A named frying oil is a
+   minor ingredient (F04) on a raw commodity or its derivative: courgette
+   "fried in corn oil" gets Maize oil. On a composite food it is not coded,
+   as EFSA wants only characterising ingredients there.
 
 
 ## Review a code
