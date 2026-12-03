@@ -17,13 +17,18 @@ Contributions and feedback are welcome.
 | Source | Country | Foods | Codes published by the source |
 |---|---|---|---|
 | [USDA FoodData Central: Foundation Foods](data/usda-fdc-foundation.csv) | US | 30 | none; all codes are drafts written here |
-| [NEVO online 2025/9.0](data/nevo-online-2025.csv) (RIVM) | NL | 60 | all 60; for 23 this set proposes a different code |
+| [NEVO online 2025/9.0](data/nevo-online-2025.csv) (RIVM) | NL | 140 | all 140; for 49 this set proposes a different code, and 20 are still under review |
 | [CoFID 2021](data/cofid-2021.csv) (Public Health England) | GB | 30 | none; all codes are drafts written here |
-| [FoodEx2 guidance, revision 2](data/efsa-foodex2-guidance-2015.csv) (EFSA, 2015) | — | 17 | all 17; for 6 this set proposes a different code |
+| [FoodEx2 guidance, revision 2](data/efsa-foodex2-guidance-2015.csv) (EFSA, 2015) | — | 17 | all 17; for 10 this set proposes a different code |
 
 The food descriptions belong to their sources. This set adds FoodEx2 codes,
 and reviews of them, beside the descriptions. Codes target EFSA catalogue
 release **MTX 17.1**.
+
+Codes describe foods as eaten, for food consumption and food composition data:
+base terms are reportable in the exposure hierarchy, and facets are used as
+for that domain. Other EFSA domains, such as zoonoses or pesticide monitoring,
+use their own hierarchies and may code the same food differently.
 
 
 ## Using the data
