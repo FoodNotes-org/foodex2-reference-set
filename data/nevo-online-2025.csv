@@ -138,4 +138,4 @@ source,source_food_id,description,published_code,proposed_code,free_text,country
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",1623,Zeewolf bereid in magnetron z toev,A029Z#F28.A0BA1,A029Z#F28.A07HB,,NL,nl,17.1,Jorn Mineur,draft,,"Bereid in magnetron is Microwave-cooking, narrower than Cooking and similar thermal preparation processes."
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",590,Zemelen tarwe-,A004P,,,NL,nl,17.1,,confirmed,Jorn Mineur,
 "NEVO online, version 2025/9.0, RIVM, Bilthoven",2370,Zoutje luchtig maisbasis,A00FE,,,NL,nl,17.1,,confirmed,Jorn Mineur,
-"NEVO online, version 2025/9.0, RIVM, Bilthoven",450,Zuurtjes,A034X,,,NL,nl,17.1,,confirmed,Jorn Mineur,
+"NEVO online, version 2025/9.0, RIVM, Bilthoven",450,Zuurtjes,A034X,A034X#F10.A0CQN,,NL,nl,17.1,Jorn Mineur,draft,,"Zuurtjes are sour sweets: Sour (""the sour taste is a characterising note"") tells them apart from the other hard candies the base term covers, such as mints and butterscotch (CONTRIBUTING, which descriptors to code, rule 1)."
