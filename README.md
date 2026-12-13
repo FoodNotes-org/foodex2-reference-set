@@ -19,7 +19,7 @@ Contributions and feedback are welcome.
 | [USDA FoodData Central: Foundation Foods](data/usda-fdc-foundation.csv) | US | 30 | none; all codes are drafts written here |
 | [NEVO online 2025/9.0](data/nevo-online-2025.csv) (RIVM) | NL | 140 | all 140; for 49 this set proposes a different code, and 20 are still under review |
 | [CoFID 2021](data/cofid-2021.csv) (Public Health England) | GB | 30 | none; all codes are drafts written here |
-| [FoodEx2 guidance, revision 2](data/efsa-foodex2-guidance-2015.csv) (EFSA, 2015) | — | 17 | all 17; for 10 this set proposes a different code |
+| [FoodEx2 guidance, revision 2](data/efsa-foodex2-guidance-2015.csv) (EFSA, 2015) | per food | 17 | all 17; for 10 this set proposes a different code |
 
 The food descriptions belong to their sources. This set adds FoodEx2 codes,
 and reviews of them, beside the descriptions. Codes target EFSA catalogue
@@ -128,7 +128,7 @@ The other columns are added by this project:
 |---|---|
 | `proposed_code` | a contributor's FoodEx2 code for the description; empty when the published code stands |
 | `free_text` | details from the description the code cannot express, separated by `; `; a `label=` prefix naming the kind of detail is optional, e.g. `source=Granny Smith apple` |
-| `country` | country of the source data, as an ISO 3166-1 two-letter code (`US`); empty for EFSA's EU-wide examples |
+| `country` | country of the source data, as an ISO 3166-1 two-letter code (`US`); for EFSA's examples, which have none, the country the food is most likely reported from |
 | `language` | language of the description, as an ISO 639-1 code (`en`) |
 | `mtx_release` | the EFSA catalogue (MTX) release the code was checked against, e.g. `17.1` |
 | `coded_by` | who wrote `proposed_code`: a name or organization; empty when there is no proposal |
