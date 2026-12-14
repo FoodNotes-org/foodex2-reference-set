@@ -6,11 +6,11 @@ USDA FoodData Central: Foundation Foods,2710815,"Apricot, with skin, raw",,A01GF
 USDA FoodData Central: Foundation Foods,2758991,"Bologna, beef",,A025R#F04.A01QX,,US,en,17.1,Jorn Mineur,draft,,
 USDA FoodData Central: Foundation Foods,2758993,"Bread, white, commercial",,A004Y#F22.A07SH,,US,en,17.1,Jorn Mineur,draft,,
 USDA FoodData Central: Foundation Foods,2685575,"Brussels sprouts, raw",,A00FV,,US,en,17.1,Jorn Mineur,draft,,
-USDA FoodData Central: Foundation Foods,2710820,"Bulgur, dry, raw",,A004G,process=Dry; process=raw,US,en,17.1,Jorn Mineur,draft,,"Raw, no heat treatment removed: bulgur is parboiled (Bulgur implies it); raw here means uncooked, which no descriptor says, so it stays as free text (CONTRIBUTING, which descriptors to code, rule 3)."
+USDA FoodData Central: Foundation Foods,2710820,"Bulgur, dry, raw",,A004G#F28.A07HS,process=Dry,US,en,17.1,Jorn Mineur,draft,,"Raw is recorded as Raw, no heat treatment, although bulgur is parboiled (Bulgur implies it). In a description, raw or onbereid describes the food as bought, before kitchen preparation, not its production; RIVM codes it this way."
 USDA FoodData Central: Foundation Foods,328841,"Cheese, cottage, lowfat, 2% milkfat",,A02QG#F07.A06ZF$F10.A077C,,US,en,17.1,Jorn Mineur,draft,,
 USDA FoodData Central: Foundation Foods,2644282,"Chickpeas, (garbanzo beans, bengal gram), dry",,A013M,,US,en,17.1,Jorn Mineur,draft,,
 USDA FoodData Central: Foundation Foods,2346385,"Cream cheese, full fat, block",,A02QZ#F03.A06JJ$F10.A077A,,US,en,17.1,Jorn Mineur,draft,,
-USDA FoodData Central: Foundation Foods,323604,"Egg, whole, raw, frozen, pasteurized",,A031R#F28.A07HV$F28.A07KQ,,US,en,17.1,Jorn Mineur,draft,,"Raw, no heat treatment removed: pasteurisation is a heat treatment; raw here means uncooked."
+USDA FoodData Central: Foundation Foods,323604,"Egg, whole, raw, frozen, pasteurized",,A031R#F28.A07HS$F28.A07HV$F28.A07KQ,,US,en,17.1,Jorn Mineur,draft,,"Raw is recorded as Raw, no heat treatment, next to Pasteurisation in production. In a description, raw or onbereid describes the food as bought, before kitchen preparation, not its production; RIVM codes it this way."
 USDA FoodData Central: Foundation Foods,2685577,"Eggplant, raw",,A00JD,,US,en,17.1,Jorn Mineur,draft,,
 USDA FoodData Central: Foundation Foods,748967,"Eggs, Grade A, Large, egg whole",,A031G#F10.A16YB,qualitative-info=Grade A quality,US,en,17.1,Jorn Mineur,draft,,
 USDA FoodData Central: Foundation Foods,2710828,"Farro, pearled, dry, raw",,A001Q#F28.A0BZV,process=Dry,US,en,17.1,Jorn Mineur,draft,,
