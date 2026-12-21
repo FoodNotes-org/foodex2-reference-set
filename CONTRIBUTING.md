@@ -56,10 +56,12 @@ code in `proposed_code`, set `status` to `draft`, and explain why in `notes`.
    A brand name means what the product's label says: code its main
    ingredients and fortification from the label, and cite the label in
    `notes`.
-2. **Unless the code already says it**: the base term carries it in the
-   catalogue (implicit facets), its name or scope note says it, or another
-   descriptor in the code does. No "Green" beside the source "Pepper, green";
-   no "Raw, no heat treatment" on a raw primary commodity.
+2. **Unless the code already carries it**: the catalogue builds it into the
+   base term or into another descriptor in the code (implicit facets), or a
+   narrower descriptor in the same facet is already there. No Mincing on Pig
+   minced meat. A name or scope note that mentions it does not count:
+   "Green" stays beside the source "Pepper, green", which builds in no
+   colour. Never "Raw, no heat treatment" on a raw primary commodity.
 3. **Code a word only with a descriptor that says what the word says.** "Raw"
    pork is not "Raw but intended to be eaten cooked"; "raw" bulgur is uncooked,
    not unheated. When no descriptor fits, put the word in `free_text`.
